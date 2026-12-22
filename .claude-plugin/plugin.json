@@ -1,0 +1,12 @@
+{
+  "name": "session-notes",
+  "version": "0.1.0",
+  "description": "Per-session notes for Claude Code: /note, /notes and a notes pane. English and Turkish.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "muminkoykiran"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/muminkoykiran/session-notes",
+  "keywords": ["claude-code", "mod", "notes", "session", "productivity", "i18n"]
+}
