@@ -4,6 +4,10 @@ Per-session notes for Claude Code. Leave yourself a note, come back later and se
 
 English (default) and Turkish. [Türkçe README](README.tr.md)
 
+![Illustration of the notes pane](assets/notes-pane.svg)
+
+*Illustration of the notes pane with sample notes; the app may look slightly different.*
+
 ## Features
 
 - `/note <title>` adds a note to the current session. Following lines become the note text.

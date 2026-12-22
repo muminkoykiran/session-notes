@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Plugin icon, CI workflow and issue templates.
+- Illustration of the notes pane in the READMEs.
 
 ## [0.1.0] - 2026-12-23
 

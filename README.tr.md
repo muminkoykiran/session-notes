@@ -4,6 +4,10 @@ Claude Code için oturum bazlı notlar. Kendine bir not bırak, döndüğünde n
 
 İngilizce (varsayılan) ve Türkçe. [English README](README.md)
 
+![Not panelinin temsili görseli](assets/notes-pane.svg)
+
+*Örnek notlarla not panelinin temsili görseli (İngilizce arayüz); uygulamadaki görünüm biraz farklı olabilir.*
+
 ## Özellikler
 
 - `/note <başlık>` geçerli oturuma not ekler. Alt satırlar not metni olur.
